@@ -2,7 +2,7 @@ Nếu không phải người trong ngành chắc bạn còn thắc mắc không 
 
 ## IT LÀ GÌ?
 
-IT – Information Technology: Là thuật ngữ bao gồm các nhóm ngành thuộc công nghệ thông tin. Được thể hiện qua việc sử dụng hệ thống máy tính, phần mềm và internet để xử lý dữ liệu và phân phân phối, lưu trữ. Nói một cách dễ hiểu hơn, công nghệ thông tin sử dụng công nghệ hiện đại để tạo thông tin, xử lý truyền dẫn thông tin và lưu trữ khai thác thông tin. Là “nhiên liệu” không thể thiếu của một nền kinh tế trên đà phát triển. Công nghệ thông tin được ứng dụng vào nhiều mặt trận từ đời sống sản xuất, kinh doanh đến kinh tế, chính trị, quốc phòng, giáo dục, y tế,… dưới nhiều hình thức dữ liệu hoàn toàn khác nhau.
+**IT – Information Technology:** Là thuật ngữ bao gồm các nhóm ngành thuộc công nghệ thông tin. Được thể hiện qua việc sử dụng hệ thống máy tính, phần mềm và internet để xử lý dữ liệu và phân phân phối, lưu trữ. Nói một cách dễ hiểu hơn, công nghệ thông tin sử dụng công nghệ hiện đại để tạo thông tin, xử lý truyền dẫn thông tin và lưu trữ khai thác thông tin. Là “nhiên liệu” không thể thiếu của một nền kinh tế trên đà phát triển. Công nghệ thông tin được ứng dụng vào nhiều mặt trận từ đời sống sản xuất, kinh doanh đến kinh tế, chính trị, quốc phòng, giáo dục, y tế,… dưới nhiều hình thức dữ liệu hoàn toàn khác nhau.
 
 ![It-la-gi](http://sv1.upsieutoc.com/2018/08/10/it-la-gi-lam-it-la-lam-gi.jpg)
 
