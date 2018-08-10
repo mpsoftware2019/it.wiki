@@ -25,7 +25,7 @@ Những việc làm công nghệ phần mềm chủ yếu nghiên cứu, thiết
 
 **Tester:** Nghề kiểm thử phần mềm chuyên kiểm thử chương trình để tìm kiếm và phát hiện lỗi của các ứng dụng, phần mềm do các lập trình viên tạo ra. Trước khi đưa sản phẩm ra thị trường hoặc bàn giao với khách hàng.
 
-### BrSE- Bridge System Engineer: Là cầu nối giữa khách hàng với các lập trình viên và chủ doanh nghiệp. Một nhân tố quan trọng dẫn đến thành công của các dự án.
+**BrSE- Bridge System Engineer:** Là cầu nối giữa khách hàng với các lập trình viên và chủ doanh nghiệp. Một nhân tố quan trọng dẫn đến thành công của các dự án.
  
 ### 3. Hệ thống cơ sở dữ liệu
  
