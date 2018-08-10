@@ -6,7 +6,7 @@ IT – Information Technology: Là thuật ngữ bao gồm các nhóm ngành thu
 
 ![It-la-gi](http://sv1.upsieutoc.com/2018/08/10/it-la-gi-lam-it-la-lam-gi.jpg)
 
-### VẬY LÀM IT LÀ LÀM GÌ?
+## VẬY LÀM IT LÀ LÀM GÌ?
 
 Cuộc chiến thu hút nhân sự ngành IT diễn ra gay gắt, không chỉ đối với doanh nghiệp CNTT tại Việt Nam mà tất cả các tập đoàn quốc tế cũng sẵn sàng "rào đón" nhân sự IT với chế độ đãi ngộ hấp dẫn và lương thưởng như Tây. 
 Những việc làm IT bao gồm:
