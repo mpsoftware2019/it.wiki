@@ -1,4 +1,4 @@
-Nếu không phải người trong ngành chắc bạn còn thắc mắc không biết IT là gì? Làm IT là làm gì? Chỉ nghĩ là sẽ làm việc với chiếc máy tính khô khan. Nhưng có nhiều cánh cửa, nhiều màu sắc mà bạn chưa thấy, cùng tìm hiểu và khám phá nhé.
+Nếu không phải người trong ngành chắc bạn còn thắc mắc không biết [It là gì](https://github.com/mpsoftware2019/it/wiki/IT-La-Gi-Lam-IT-La-Lam-Gi/)? Làm IT là làm gì? Chỉ nghĩ là sẽ làm việc với chiếc máy tính khô khan. Nhưng có nhiều cánh cửa, nhiều màu sắc mà bạn chưa thấy, cùng tìm hiểu và khám phá nhé.
 
 ## IT LÀ GÌ?
 
@@ -16,6 +16,8 @@ Những việc làm IT bao gồm:
 ### 1. Công nghệ phần cứng: 
 
 Liên quan đến phần cứng máy tính, các linh kiện phần cứng bao gồm những việc làm như: Kỹ thuật viên, kỹ sư thiết kế: Nghiên cứu và thiết kế các chức năng của máy tính, tham gia sản xuất các thiết bị máy tính. Thiết kế phần cứng theo yêu cầu khách hàng. 
+
+> Xem thêm: [Việc làm java](http://mpsoftware.com.vn/vi/tuyen-dung-java) hấp dẫn, chế độ đãi ngộ cao.
 
 ### 2. Công nghệ phần mềm: 
 
